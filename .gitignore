@@ -1,0 +1,78 @@
+﻿# 依赖与构建产物
+node_modules/
+target/
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+control-plane/frontend/dist/
+
+# 配置与密钥（示例文件保留）
+.env
+.env.*
+!.env.example
+control-plane/backend/.env
+control-plane/backend/.secrets.json
+control-plane/backend/config/remote_benchmark.json
+control-plane/backend/app/config/remote_benchmark.json
+device-plane/server-rust/config.toml
+!device-plane/server-rust/config.toml.example
+
+# 数据与日志
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.log
+# 协作中枢网站已移到桌面 web statics/（不在本仓库内）
+impl/scripts/contract/.pytest-tmp/
+
+# 模型权重与大文件
+*.gguf
+*.safetensors
+*.bin
+*.pth
+impl/deploy/.run/
+shared/agents/minimax/*-append-*.md
+-integrated platform.zip
+impl/control-plane/backend/.secrets.json
+shared/agents/minimax/*-append-*
+impl/control-plane/backend/.env
+impl/device-plane/server-rust/.env.edge
+
+# 预编译二进制：改由 GitHub Release 分发（源码在 impl/device-plane/web/src-tauri）
+impl/device-plane/edge-cluster-desktop.exe
+impl/device-plane/edge-cluster-server.exe
+impl/device-plane/edge-cluster-agent.exe
+
+# IDE
+.idea/
+.vscode/
+
+# Product releases exclude development coordination and local device state.
+/accept/
+/handoff/
+/inbox/
+/review/
+/shared/
+/AGENTS.md
+/impl/DONE.md
+/impl/scripts/hub-*
+/impl/scripts/workbuddy-run.ps1
+/impl/device-plane/node-agent-rust/state/
+
+.env
+.env.*
+!.env.example
+**/remote_benchmark.json
+**/.secrets.json
+*.pem
+*.key
+*.p12
+*.log
+*.sqlite*
+*.db*
+**/state/
+**/dist/
+**/node_modules/
+**/target/

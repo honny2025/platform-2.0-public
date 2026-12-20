@@ -1,0 +1,120 @@
+/* 全局样式重置与深色主题定义 */
+:root {
+  color-scheme: dark;
+  --bg-dark: #0a111e;
+  --bg-surface: #111d2d;
+  --text-muted: #91a3bb;
+  --accent-cyan: #39cdda;
+  --accent-blue: #76a8ff;
+  --accent-amber: #f2b96b;
+  --accent-emerald: #38d4a0;
+  --border-color: rgba(158, 184, 213, .13);
+  --el-color-primary: #21b9c8;
+  --el-color-primary-light-3: #56d2dc;
+  --el-color-primary-dark-2: #188f9d;
+  --el-text-color-primary: #edf5fb;
+  --el-text-color-regular: #bbc9d8;
+  --el-text-color-placeholder: #7f92aa;
+  --el-border-color: #2a3a50;
+  --el-fill-color-blank: #142237;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-dark);
+  color: #f8fafc;
+  overflow-y: auto !important; /* 彻底解锁滚轮 */
+}
+
+body {
+  width: 100%;
+  min-height: 100%;
+  background-color: var(--bg-dark);
+  color: #f8fafc;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-y: auto !important; /* 彻底解锁滚轮 */
+}
+
+a { color: var(--accent-cyan); }
+button, input, textarea { font: inherit; }
+:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0e17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* 覆盖 Element Plus 的全亮色默认 */
+.el-card {
+  --el-card-bg-color: #111d2d !important;
+  --el-border-color-light: var(--border-color) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 38px rgba(2, 8, 18, .11) !important;
+}
+
+.el-table {
+  --el-table-bg-color: #111d2d !important;
+  --el-table-tr-bg-color: #111d2d !important;
+  --el-table-header-bg-color: #17263a !important;
+  --el-table-border-color: var(--border-color) !important;
+  --el-table-text-color: #f8fafc !important;
+  --el-table-header-text-color: #94a3b8 !important;
+}
+
+.el-dialog {
+  --el-dialog-bg-color: #111d2d !important;
+  border-radius: 14px;
+}
+
+.el-input__wrapper, .el-select__wrapper, .el-textarea__inner {
+  background-color: #16263a !important;
+  box-shadow: 0 0 0 1px rgba(166, 194, 223, .16) inset !important;
+  color: #f8fafc !important;
+}
+
+.el-input__inner {
+  color: #f8fafc !important;
+}
+
+.el-form-item__label { color: #bbccde !important; }
+.el-button { border-radius: 9px; }
+.el-button--primary { font-weight: 700; }
+.el-alert { border-radius: 10px; }
+.el-empty__description p { color: var(--text-muted); }
+.mobile-drawer .el-drawer__body { padding: 0; background: #0b1220; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* 工具类 */
+.mt-8 { margin-top: 8px !important; }
+.mt-16 { margin-top: 16px !important; }
+.mt-24 { margin-top: 24px !important; }
+.mb-8 { margin-bottom: 8px !important; }
+.mb-16 { margin-bottom: 16px !important; }
+.mb-24 { margin-bottom: 24px !important; }

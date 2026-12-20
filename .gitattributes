@@ -1,0 +1,5 @@
+# 仓库根属性。
+# 宿主 core.autocrlf=true 时，git archive 会按工作区形式导出，未锁属性的文本会被写成 CRLF。
+# Linux 脚本必须锁定 LF：首行 #!/usr/bin/env bash 后带 CR 会让解释器报 bad interpreter。
+*.sh   text eol=lf
+*.bash text eol=lf

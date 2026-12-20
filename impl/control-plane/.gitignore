@@ -1,0 +1,44 @@
+# Local credentials and machine-specific settings
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Installed packages and generated builds
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tsbuildinfo
+
+# Runtime data, exports, browser profiles, and backups
+data/
+backend/data/
+backend/celerybeat-schedule
+*.db
+*.sqlite
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.env
+.env.*
+!.env.example
+**/remote_benchmark.json
+**/.secrets.json
+*.pem
+*.key
+*.p12
+*.log
+*.sqlite*
+*.db*
+**/state/
+**/dist/
+**/node_modules/
+**/target/
